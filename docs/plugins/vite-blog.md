@@ -30,6 +30,7 @@ Adding a blog to a Vite site usually means bringing in a second framework, or a 
 - **Bad posts fail the build.** A missing title, a bad date, an unknown tag, an image without alt text or a dead link stops the build and names the file and line.
 - **Search without a server.** A small index is built with the site and searched in the browser, only once someone starts typing.
 - **The usual blog parts are built in:** topic pages, pagination, RSS, Atom and JSON feeds, a sitemap, social cards, share links, related posts, series and a site-wide announcement banner.
+- **A subscribe dialog.** The feed links open a dialog that explains feeds, lets readers pick RSS, Atom or JSON Feed, and can link to your own email signup page.
 - **Drafts and scheduled posts** stay out of the build until they are ready.
 - **Vue is optional.** Ready-made Vue components are there if you want them, with the same markup as the static pages.
 
