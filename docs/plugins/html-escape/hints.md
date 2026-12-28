@@ -6,7 +6,7 @@ htmlEscape:
 
 # Hints Demo
 
-A live example of [hints](/plugins/html-escape/#hints) for HTML Escape. This page turns them on in its frontmatter, so every spot the plugin escaped or corrected below has a wavy underline. Hover one, or click or tap it, to see what is wrong, how to fix it, and which line of this page's source it is on.
+A live example of [hints](/plugins/html-escape/#hints) for HTML Escape. This page turns them on in its frontmatter, so every spot the plugin escaped or corrected below has a wavy underline. Hover one, click or tap it, or move to it with Tab, to see what is wrong, how to fix it, and which line of this page's source it is on.
 
 ```md
 ---

@@ -413,7 +413,7 @@ It applies to unbalanced tags, stray `<?…?>` and CDATA, and `{{ }}` in prose. 
 
 ## Hints
 
-Escaping keeps the build green, but the mistake is still on the page. Turn on `hints` and every spot the plugin escaped or corrected gets a wavy underline and a `not-allowed` cursor. Hover it, or click or tap it, and a popover says what is wrong, how to fix it, and which line of which file it is on.
+Escaping keeps the build green, but the mistake is still on the page. Turn on `hints` and every spot the plugin escaped or corrected gets a wavy underline and a `not-allowed` cursor. Hover it, click or tap it, or move to it with Tab, and a popover says what is wrong, how to fix it, and which line of which file it is on.
 
 - **Errors**, underlined in red: unbalanced tags, unclosed comments, and stray `<?…?>` and CDATA. Each would have failed the build or hidden part of the page.
 - **Warnings**, underlined in amber: void end tags the plugin rewrote or removed, and `{{ }}` in prose. Braces in code are never marked.
@@ -444,8 +444,9 @@ A page can also turn hints on or off for itself in its frontmatter, with `htmlEs
 
 | `enableHtmlEscapeHints` option | Default | Description                                                                     |
 | ------------------------------ | ------- | ------------------------------------------------------------------------------- |
-| `hover`                        | `true`  | Show the popover on mouse hover. `false` for click and tap only.                |
+| `hover`                        | `true`  | Show the popover on mouse hover. `false` turns off hover.                       |
 | `hoverDelay`                   | `300`   | Milliseconds the mouse rests on a hint before the popover shows.                |
+| `keyboard`                     | `true`  | Give each hint a tab stop, and show its popover while it has focus.             |
 | `injectStyles`                 | `true`  | Inject the default styles. `false` lets you style `.html-escape-hint` yourself. |
 
 The colors follow the VitePress theme and can be changed with the `--html-escape-hint-error` and `--html-escape-hint-warning` CSS variables.

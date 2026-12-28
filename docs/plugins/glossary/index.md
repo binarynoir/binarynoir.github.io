@@ -62,9 +62,15 @@ It won't overwrite a `markdown.config` you already have, including one set by an
 
 It also works with plain markdown-it: `new MarkdownIt().use(glossaryAbbr, { file: 'glossary.md' })`.
 
-### Hover, click and tap
+### Hover, click, tap and keyboard
 
-`<abbr title>` tooltips need a mouse hover, so they never show on a phone or tablet. Call `enableGlossaryTooltips()` once in the browser and every term gets a small popover that works with any input: hover a term with a mouse (click to pin it open), or tap it on a touch screen. Tap the term again, tap elsewhere, scroll, or press Escape to dismiss it. While the popover is open the term's `title` is lifted so the browser's own tooltip doesn't show on top of it, then restored.
+`<abbr title>` tooltips need a mouse hover, so they never show on a phone or tablet, and the keyboard can't reach them. Call `enableGlossaryTooltips()` once in the browser and every term gets a small popover:
+
+- **Mouse:** hover a term to show it, or click to pin it open.
+- **Touch:** tap a term.
+- **Keyboard:** press Tab to move to a term. Enter or Space toggles it.
+
+Tap the term again, tap elsewhere, scroll, or press Escape to dismiss it. While the popover is open the term's `title` is lifted so the browser's own tooltip doesn't show on top of it, then restored.
 
 In VitePress, call it from your theme's `enhanceApp`:
 
@@ -81,13 +87,14 @@ export default {
 };
 ```
 
-| Option         | Default         | Description                                                                           |
-| -------------- | --------------- | ------------------------------------------------------------------------------------- |
-| `selector`     | `'abbr[title]'` | Which elements carry a definition in their `title`.                                   |
-| `hover`        | `true`          | Show on mouse hover too. `false` for click and tap only.                              |
-| `hoverDelay`   | `500`           | Milliseconds the mouse must rest on a term before the popover shows. `0` for instant. |
-| `touchOnly`    | `false`         | Respond to touch input only, leaving mouse users the native tooltip.                  |
-| `injectStyles` | `true`          | Inject the default popover styles. `false` lets you style `.glossary-popover`.        |
+| Option         | Default         | Description                                                                                                                                  |
+| -------------- | --------------- | -------------------------------------------------------------------------------------------------------------------------------------------- |
+| `selector`     | `'abbr[title]'` | Which elements carry a definition in their `title`.                                                                                          |
+| `hover`        | `true`          | Show on mouse hover. `false` turns off hover.                                                                                                |
+| `hoverDelay`   | `500`           | Milliseconds the mouse must rest on a term before the popover shows. `0` for instant.                                                        |
+| `keyboard`     | `true`          | Give each term outside a link a tab stop, and show its popover while it has focus. On a page with many terms, `firstOnly` means fewer stops. |
+| `touchOnly`    | `false`         | Respond to touch input only, leaving mouse users the native tooltip. Turns off `hover` and `keyboard`.                                       |
+| `injectStyles` | `true`          | Inject the default popover styles. `false` lets you style `.glossary-popover`.                                                               |
 
 Terms get a help (question mark) cursor for mouse users, which you can override in your own CSS. On touch screens they get a pointer cursor instead, which iOS Safari needs before it will deliver taps. The default look follows VitePress theme colors and can be overridden with the `--glossary-popover-bg`, `--glossary-popover-fg`, and `--glossary-popover-border` CSS variables. `enableGlossaryTooltips()` returns a function that removes its listeners.
 

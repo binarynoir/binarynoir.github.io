@@ -122,8 +122,9 @@ The two work together. Links matched by `ignoreDeadLinks` stay links, so use it 
 
 | Option         | Default | Description                                                                     |
 | -------------- | ------- | ------------------------------------------------------------------------------- |
-| `hover`        | `true`  | Show the popover on mouse hover. `false` for click and tap only.                |
+| `hover`        | `true`  | Show the popover on mouse hover. `false` turns off hover.                       |
 | `hoverDelay`   | `300`   | Milliseconds the mouse rests on a hint before the popover shows.                |
+| `keyboard`     | `true`  | Give each hint a tab stop, and show its popover while it has focus.             |
 | `injectStyles` | `true`  | Inject the default styles. `false` lets you style `.broken-link-hint` yourself. |
 
 The colors follow the VitePress theme and can be changed with the `--broken-link-hint-error` CSS variable.

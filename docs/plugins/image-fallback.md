@@ -18,7 +18,7 @@ The image below points at a file that does not exist on purpose: `./missing-imag
 
 ![This image is intentionally missing to demonstrate the fallback](./missing-image-demo.png)
 
-Hover the placeholder, or click or tap it, to see what is missing and where it was imported from. When you run the build or look at the deploy log, you will see the same file and line in the warning:
+Hover the placeholder, click or tap it, or move to it with Tab, to see what is missing and where it was imported from. When you run the build or look at the deploy log, you will see the same file and line in the warning:
 
 ```txt
 [vite-plugin-image-fallback] Could not find …/docs/plugins/missing-image-demo.png (imported by plugins/image-fallback.md:19). Using fallback image.
@@ -96,7 +96,7 @@ export default {
 
 Each placeholder gets a dashed outline and a popover that names the missing import, and the file and line that imported it. The plugin records them in a `#image-fallback=…` fragment on the placeholder's URL, which the browser ignores when it loads the image.
 
-`enableImageFallbackHints(options)` takes `hover` (default `true`), `hoverDelay` (default `300` milliseconds) and `injectStyles` (default `true`), the same options as Broken Links. It also takes `devPlaceholders`, on by default when the Vite dev server served the page, which turns the `HEAD` checks on or off. The colors follow the VitePress theme and can be changed with the `--image-fallback-hint-error` CSS variable.
+`enableImageFallbackHints(options)` takes `hover` (default `true`), `hoverDelay` (default `300` milliseconds), `keyboard` (default `true`) and `injectStyles` (default `true`), the same options as Broken Links. It also takes `devPlaceholders`, on by default when the Vite dev server served the page, which turns the `HEAD` checks on or off. The colors follow the VitePress theme and can be changed with the `--image-fallback-hint-error` CSS variable.
 
 To skip placeholders in your own code, for example in a click-to-zoom handler, use `isImageFallback(img)`. It is true for built placeholders, and for dev ones once they have been found:
 
