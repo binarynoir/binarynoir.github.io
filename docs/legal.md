@@ -31,4 +31,4 @@ Other product, company and project names mentioned on this site (VitePress, Vue,
 
 ## Contact
 
-For permission requests, open an issue on the [site repository](https://github.com/binarynoir/binarynoir.github.io).
+For permission requests, email [hello@binarynoir.com](mailto:hello@binarynoir.com).

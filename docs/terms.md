@@ -5,7 +5,7 @@ description: 'The terms for using binarynoir.com and the software on it.'
 
 # Terms of Use
 
-Last updated: October 8, 2026.
+Last updated: December 28, 2026.
 
 By using this site you agree to these terms. If you don't agree, please don't use it. See also the [Legal](/legal) page for ownership and trademark details.
 
@@ -43,4 +43,4 @@ These terms may be updated from time to time. The date above shows the latest re
 
 ## Contact
 
-Questions about these terms can be sent by opening an issue on the [site repository](https://github.com/binarynoir/binarynoir.github.io).
+For questions about these terms, email [hello@binarynoir.com](mailto:hello@binarynoir.com).

@@ -48,4 +48,4 @@ This page may be updated from time to time. The date above shows the latest revi
 
 ## Contact
 
-Questions about privacy can be sent by opening an issue on the [site repository](https://github.com/binarynoir/binarynoir.github.io).
+For questions about privacy, email [hello@binarynoir.com](mailto:hello@binarynoir.com).
