@@ -83,6 +83,7 @@ The page shell is any HTML page with two markers. The plugin writes the title an
 <html lang="en">
   <head>
     <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
     <!--blog:head-->
   </head>
   <body>
