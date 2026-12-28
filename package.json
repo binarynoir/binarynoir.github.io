@@ -30,7 +30,7 @@
     "@binarynoir/vite-plugin-optimize-images": "^0.2.3",
     "@binarynoir/vitepress-auto-navbar": "^0.8.4",
     "@binarynoir/vitepress-auto-sidebar": "^0.11.4",
-    "@binarynoir/vitepress-blog": "^0.7.4",
+    "@binarynoir/vitepress-blog": "^0.7.5",
     "@binarynoir/vitepress-broken-links": "^0.1.6",
     "@binarynoir/vitepress-downloads": "^0.1.7",
     "@binarynoir/vitepress-exclude": "^0.2.3",
