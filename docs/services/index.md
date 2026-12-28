@@ -36,7 +36,7 @@ We fix that. We set up one docs site for your team, connect it to your tickets a
 | [Ongoing help](#ongoing-help)         | $1,200/month | 8 hours a month            |
 | [Hourly work](#hourly-work)           | $175/hour    | Billed in 30-minute blocks |
 
-Prices are in US dollars. Not sure which one fits? Most teams start with a strategy session, and its fee counts toward a starter build.
+Prices are in US dollars. Not sure which one fits? Start with a strategy session. If you book a starter build within 60 days, the $450 counts toward it.
 
 ### Strategy session {#strategy-session}
 
@@ -51,7 +51,7 @@ You leave knowing what to build and in what order, then build it yourselves.
 
 [See the full agenda](/services/strategy-session)
 
-### Starter build ((tag|Most popular|green)) {#starter-build}
+### Starter build {#starter-build}
 
 **From $4,500 · fixed price · about 2 to 3 weeks**
 

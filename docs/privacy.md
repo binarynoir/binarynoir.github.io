@@ -4,17 +4,30 @@ title: Privacy
 
 # Privacy
 
-Last updated: October 9, 2026.
+Last updated: December 28, 2026.
 
 This site does not collect any data about you. There are no accounts, no forms, no analytics, no advertising, no tracking and no cookies. See also the [Terms of Use](/terms) and the [Legal](/legal) page.
 
 ## What this site collects
 
-Nothing. BinaryNoir does not gather, store, sell or share personal information or usage data about visitors, and the site does not load scripts, fonts, images or other content from third-party services.
+Nothing. BinaryNoir does not gather, store, sell or share personal information or usage data about visitors.
+
+## Images from other sites
+
+Some app and plugin pages show small badges, such as a version number or a license. Those images load from [Shields.io](https://shields.io) and, on the VS Code page, from vsmarketplacebadges.dev. When you open one of those pages, your browser asks these services for the images, so they can see your IP address and basic browser details. We don't control what they do with that information.
+
+Everything else on the site, including its scripts and fonts, loads from the site itself.
 
 ## Cookies and local storage
 
-The site sets no cookies. Your browser may keep one small setting on your own device: your light or dark theme choice, saved in the browser's local storage so the site looks the way you left it. It stays on your device, is never sent anywhere, and you can remove it any time by clearing this site's data in your browser.
+The site sets no cookies. Your browser may keep a few small things on your own device:
+
+- Your light or dark theme choice
+- Which announcements you've closed
+- Whether search shows the detailed list
+- Your last search, until you close the tab
+
+They stay on your device and are never sent anywhere. You can remove them any time by clearing this site's data in your browser.
 
 ## Search
 

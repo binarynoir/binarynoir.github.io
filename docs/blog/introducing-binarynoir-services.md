@@ -32,6 +32,6 @@ So we now do the setup for you. We build one docs site for your team, connect it
 - **[Starter build](/services/#starter-build).** We build it, set it up for your team and hand it over in about three weeks.
 - **[Ongoing help](/services/#ongoing-help).** A monthly block of hours for new integrations and upkeep.
 
-There's also hourly work for one-off fixes. Rates and what's included are on the [services page](/services/). Most teams start with a strategy session, and its fee counts toward a starter build.
+There's also hourly work for one-off fixes. Rates and what's included are on the [services page](/services/). Not sure which one fits? Start with a strategy session. If you book a starter build within 60 days, the $450 counts toward it.
 
 Questions? Email [hello@binarynoir.com](mailto:hello@binarynoir.com?subject=Services%20enquiry).
