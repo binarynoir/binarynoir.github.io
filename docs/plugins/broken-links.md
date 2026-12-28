@@ -1,5 +1,6 @@
 ---
 title: Broken Links
+description: 'Stop a dead link from failing your VitePress build. It shows as text, with a hint that names the file and line.'
 ---
 
 # Broken Links ((tag|VitePress plugin|blue)) ((tag|markdown-it|orange))

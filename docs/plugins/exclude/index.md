@@ -1,5 +1,6 @@
 ---
 title: Exclude
+description: 'Keep drafts and other pages out of your VitePress build with a .exclude file in the folder that holds them.'
 ---
 
 # Exclude ((tag|VitePress plugin|blue))

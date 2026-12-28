@@ -1,5 +1,6 @@
 ---
 title: Privacy
+description: 'What binarynoir.com stores in your browser, and which other sites it contacts.'
 ---
 
 # Privacy

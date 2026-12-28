@@ -1,5 +1,6 @@
 ---
 title: Strategy session
+description: 'A two-hour working session for teams that want to run their work from docs, tickets and AI. You leave with a short plan.'
 ---
 
 # Strategy session ((tag|2 hours|blue))

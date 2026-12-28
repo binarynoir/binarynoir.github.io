@@ -1,5 +1,6 @@
 ---
 title: NoirWatch
+description: 'Watch web pages from the command line and get a desktop or phone notification when one changes.'
 ---
 
 # NoirWatch ((tag|Shell|grey)) ((tag|Homebrew|green))

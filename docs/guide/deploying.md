@@ -1,5 +1,6 @@
 ---
 title: Deploying to GitHub Pages
+description: 'How to publish a VitePress site to GitHub Pages with GitHub Actions on every push to main.'
 ---
 
 # Deploying to GitHub Pages ((tag|Guide|blue))

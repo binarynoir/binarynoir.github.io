@@ -1,5 +1,6 @@
 ---
 title: Glossary
+description: 'The terms used on binarynoir.com, and what each one means.'
 glossary: false
 ---
 

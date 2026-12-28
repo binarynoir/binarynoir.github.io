@@ -1,5 +1,6 @@
 ---
 title: Plugins
+description: "Free, open-source plugins for VitePress and Vite: menus, badges, glossaries, blogs, images, and builds that don't fail on a dead link."
 ---
 
 # Plugins

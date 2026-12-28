@@ -1,5 +1,6 @@
 ---
 title: Auto Sidebar
+description: 'Build the VitePress sidebar from your folders. Add a Markdown file and it appears, titled from its heading.'
 ---
 
 # Auto Sidebar ((tag|VitePress plugin|blue))

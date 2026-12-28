@@ -1,5 +1,6 @@
 ---
 title: Markdown Tags
+description: 'Write ((tag|Done|green)) in Markdown and get a colored status badge in VitePress, VS Code and Obsidian.'
 ---
 
 # Markdown Tags ((tag|VitePress plugin|blue)) ((tag|VS Code|blue)) ((tag|Obsidian|purple))

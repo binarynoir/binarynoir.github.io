@@ -1,5 +1,6 @@
 ---
 title: callrx
+description: 'Look up US amateur radio callsigns from your terminal, using FCC license records.'
 ---
 
 # callrx ((tag|Rust|orange)) ((tag|Homebrew|green))

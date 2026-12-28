@@ -1,5 +1,6 @@
 ---
 title: VitePress
+description: 'Colored status badges on a VitePress site, and pages that list every tag you have used.'
 ---
 
 # Markdown Tags for VitePress ((tag|VitePress plugin|blue))

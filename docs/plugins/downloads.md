@@ -1,5 +1,6 @@
 ---
 title: Downloads
+description: 'Keep downloadable files next to the VitePress pages that use them, and link to them with a relative path.'
 ---
 
 # Downloads ((tag|VitePress plugin|blue))

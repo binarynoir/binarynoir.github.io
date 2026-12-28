@@ -1,5 +1,6 @@
 ---
 title: Visual Studio Code
+description: "See status badges in VS Code's built-in Markdown preview. There are no settings to change."
 ---
 
 # Markdown Tags for VS Code ((tag|VS Code extension|blue))

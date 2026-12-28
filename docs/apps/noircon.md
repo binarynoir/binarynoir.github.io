@@ -1,5 +1,6 @@
 ---
 title: NoirCon
+description: 'Check websites, servers and ports from the command line, and get notified when one goes down and when it comes back.'
 ---
 
 # NoirCon ((tag|Shell|grey)) ((tag|Homebrew|green))

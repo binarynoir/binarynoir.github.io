@@ -1,5 +1,6 @@
 ---
 title: Image Fallback
+description: 'Stop a missing image from failing your Vite build. A placeholder takes its place, and a warning names the import.'
 ---
 
 # Image Fallback ((tag|Vite plugin|purple))

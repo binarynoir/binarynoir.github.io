@@ -1,5 +1,6 @@
 ---
 title: Guide
+description: 'How this site is built and shipped, with working examples you can copy into your own VitePress docs.'
 ---
 
 # Guide

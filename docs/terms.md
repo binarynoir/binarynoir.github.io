@@ -1,5 +1,6 @@
 ---
 title: Terms of Use
+description: 'The terms for using binarynoir.com and the software on it.'
 ---
 
 # Terms of Use

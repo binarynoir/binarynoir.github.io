@@ -1,5 +1,6 @@
 ---
 title: Apps roadmap
+description: 'What is done and what is planned for the BinaryNoir command-line apps.'
 tagged:
   include: [done, planned]
   folders: [apps]

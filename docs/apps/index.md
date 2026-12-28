@@ -1,5 +1,6 @@
 ---
 title: Apps
+description: 'Small command-line tools that tell you when a web page changes or a server goes down, plus a ham radio callsign lookup.'
 ---
 
 # Apps

@@ -1,5 +1,6 @@
 ---
 title: Text Style
+description: 'Color and size text inline in VitePress Markdown, without writing HTML.'
 ---
 
 # Text Style ((tag|VitePress plugin|blue)) ((tag|markdown-it|orange))

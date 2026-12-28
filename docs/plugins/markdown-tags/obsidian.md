@@ -1,5 +1,6 @@
 ---
 title: Obsidian
+description: 'See status badges in Obsidian, in Reading view and Live Preview, including inside tables.'
 ---
 
 # Markdown Tags for Obsidian ((tag|Obsidian plugin|purple))

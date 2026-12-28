@@ -1,5 +1,6 @@
 ---
 title: Sidebar Accordion
+description: 'Keep one group open at a time in the VitePress sidebar, and add a filter to find pages in long ones.'
 ---
 
 # Sidebar Accordion ((tag|VitePress plugin|blue))

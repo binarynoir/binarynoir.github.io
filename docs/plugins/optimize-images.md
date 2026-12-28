@@ -1,5 +1,6 @@
 ---
 title: Optimize Images
+description: 'Shrink the PNG, JPEG, WebP and SVG images in your Vite build. Your source files are never changed.'
 ---
 
 # Optimize Images ((tag|Vite plugin|purple))

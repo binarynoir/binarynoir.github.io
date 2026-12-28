@@ -1,5 +1,6 @@
 ---
 title: Blog for Vite
+description: 'Add a Markdown blog to a plain Vite site. Posts become HTML pages in your own design that read without JavaScript.'
 ---
 
 # Blog for Vite ((tag|Vite plugin|purple))

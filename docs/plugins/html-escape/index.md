@@ -1,5 +1,6 @@
 ---
 title: HTML Escape
+description: 'Stop stray angle brackets and {{ }} in Markdown from breaking your VitePress build. They show up as text.'
 ---
 
 # HTML Escape ((tag|VitePress plugin|blue)) ((tag|markdown-it|orange))

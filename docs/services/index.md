@@ -1,5 +1,6 @@
 ---
 title: Services
+description: "We set up one place for your team's docs, tickets and meeting notes, with AI that can report on all of it."
 ---
 
 # Services ((tag|Consulting|blue))

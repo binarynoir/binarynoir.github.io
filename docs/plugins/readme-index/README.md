@@ -1,5 +1,6 @@
 ---
 title: README Index
+description: "Move a VuePress site to VitePress without renaming files. Each folder's README.md is served as its index page."
 ---
 
 # README Index ((tag|VitePress plugin|blue)) ((tag|markdown-it|orange))

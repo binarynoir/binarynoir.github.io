@@ -1,5 +1,6 @@
 ---
 title: How this site works
+description: 'The plugins behind binarynoir.com, what each one does here, and how to add a page.'
 ---
 
 # How this site works ((tag|Guide|blue))

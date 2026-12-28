@@ -1,5 +1,6 @@
 ---
 title: Auto Navbar
+description: 'Build the VitePress navbar from your folders. Small .nav files set the order and titles.'
 ---
 
 # Auto Navbar ((tag|VitePress plugin|blue))

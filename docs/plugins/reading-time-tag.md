@@ -1,5 +1,6 @@
 ---
 title: Reading Time Tag
+description: 'Show how long a VitePress page takes to read. Write [[readingTime]] and the figure is worked out at build time.'
 ---
 
 # Reading Time Tag ((tag|VitePress plugin|blue))

@@ -1,5 +1,6 @@
 ---
 title: Legal
+description: 'Copyright, licensing and trademark information for BinaryNoir.'
 ---
 
 # Legal

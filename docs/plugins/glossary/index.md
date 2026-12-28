@@ -1,5 +1,6 @@
 ---
 title: Glossary Tooltips
+description: 'Define a term once in a Markdown file, and every mention of it on your site gets a tooltip with the definition.'
 ---
 
 # Glossary Tooltips ((tag|VitePress plugin|blue)) ((tag|markdown-it|orange))

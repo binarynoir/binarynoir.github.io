@@ -1,5 +1,6 @@
 ---
 title: Blog
+description: 'Turn any VitePress page into a blog post with frontmatter. Run one main blog, section blogs, or both, with RSS feeds.'
 ---
 
 # Blog ((tag|VitePress plugin|blue)) ((tag|markdown-it|orange))

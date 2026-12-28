@@ -1,5 +1,6 @@
 ---
 title: Tagged pages
+description: 'Every status badge used on binarynoir.com, grouped by label, with links to where it appears.'
 tagged: true
 ---
 

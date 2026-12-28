@@ -22,6 +22,7 @@ import {
   blogVitePlugin,
   writeBlogFeeds,
 } from '@binarynoir/vitepress-blog/vitepress';
+import { socialHead } from './social.mts';
 
 // import.meta.dirname, not __dirname: VitePress configs are ESM.
 const docsRoot = path.resolve(import.meta.dirname, '..');
@@ -64,6 +65,11 @@ const blogOptions = {
   cover: true,
 };
 
+// Made-up pages that only exist to fill the demos. They are built and linked from the demo they
+// belong to, but left out of site search and the sitemap so they don't pass for real content.
+const EXAMPLE_PAGE =
+  /^plugins\/(blog\/(browse|demo)|auto-sidebar\/titles-demo)\/(?!(team\/)?(index)?(\.md)?$)/;
+
 export default defineConfig({
   title: 'BinaryNoir',
   description:
@@ -84,7 +90,10 @@ export default defineConfig({
   // as VuePress did, so a VuePress site can move over without renaming files.
   rewrites: readmeRewrites(docsRoot),
 
-  sitemap: { hostname: SITE_URL },
+  sitemap: {
+    hostname: SITE_URL,
+    transformItems: (items) => items.filter(({ url }) => !EXAMPLE_PAGE.test(url)),
+  },
 
   head: [
     ['link', { rel: 'icon', type: 'image/svg+xml', href: '/favicon.svg' }],
@@ -101,16 +110,7 @@ export default defineConfig({
     ],
     ['meta', { name: 'theme-color', content: '#111111' }],
     ['meta', { property: 'og:type', content: 'website' }],
-    ['meta', { property: 'og:title', content: 'BinaryNoir' }],
-    [
-      'meta',
-      {
-        property: 'og:description',
-        content:
-          'Open-source VitePress plugins and command-line tools by BinaryNoir, plus docs site setup for teams.',
-      },
-    ],
-    ['meta', { property: 'og:url', content: SITE_URL }],
+    ['meta', { property: 'og:site_name', content: 'BinaryNoir' }],
   ],
 
   themeConfig: {
@@ -148,7 +148,17 @@ export default defineConfig({
       { icon: 'rss', link: '/blog/feed.xml', ariaLabel: 'Blog RSS feed', target: '_self' },
     ],
 
-    search: { provider: 'local' },
+    search: {
+      provider: 'local',
+      options: {
+        _render: async (src, env, md) => {
+          const html = await md.renderAsync(src, env);
+          return EXAMPLE_PAGE.test(env.relativePath) || env.frontmatter?.search === false
+            ? ''
+            : html;
+        },
+      },
+    },
 
     editLink: {
       pattern: 'https://github.com/binarynoir/binarynoir.github.io/edit/main/docs/:path',
@@ -209,8 +219,12 @@ export default defineConfig({
     blogPageData(pageData, context, blogOptions);
   },
 
-  // @binarynoir/vitepress-blog: social-card tags on posts, and RSS links on blogs and their posts.
-  transformHead: (context) => blogHead(context, blogOptions),
+  // Link-preview tags: ours for each page, and @binarynoir/vitepress-blog's for posts, which also
+  // adds the RSS links on blogs and their posts.
+  transformHead: async (context) => [
+    ...socialHead(context, SITE_URL),
+    ...(await blogHead(context, blogOptions)),
+  ],
 
   // @binarynoir/vitepress-blog: writes each blog's feed.xml once the pages are built.
   buildEnd: (siteConfig) => writeBlogFeeds(siteConfig, blogOptions),
