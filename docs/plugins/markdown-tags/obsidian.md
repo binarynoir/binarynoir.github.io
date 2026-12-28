@@ -25,7 +25,7 @@ Write tags in any note, the same as everywhere else:
 ((tag|todo)) ((tag|in-progress|#ffcc00)) ((tag|done|#28a745|#ffffff)) ((<tag|planned))
 ```
 
-In a table, prefer the `/` separator so the `|` doesn't split the cell: `((tag/Done/green))`. To change how tags look, edit the plugin's `styles.css`. An invalid color falls back to grey.
+In a table, prefer the `/` separator so the `|` doesn't split the cell: `((tag/Done/green))`. To change how tags look, add a [CSS snippet](https://help.obsidian.md/snippets) such as `.bn-tags.green { --bn-bg: #2e8555; }`. An invalid color is ignored, so the tag keeps its label's color, or grey if it has none.
 
 [Source and full README on GitHub](https://github.com/binarynoir/obsidian-markdown-tags)
 

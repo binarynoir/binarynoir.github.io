@@ -35,7 +35,7 @@
     "@binarynoir/vitepress-downloads": "^0.1.7",
     "@binarynoir/vitepress-exclude": "^0.2.3",
     "@binarynoir/vitepress-html-escape": "^0.4.6",
-    "@binarynoir/vitepress-markdown-tags": "^0.2.11",
+    "@binarynoir/vitepress-markdown-tags": "^0.2.12",
     "@binarynoir/vitepress-reading-time-tag": "^0.1.12",
     "@binarynoir/vitepress-readme-index": "^0.1.5",
     "@binarynoir/vitepress-sidebar-accordion": "^0.3.4",

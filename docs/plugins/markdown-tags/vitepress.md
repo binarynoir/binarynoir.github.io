@@ -94,6 +94,6 @@ Labels match case-insensitively, and tags inside code are ignored.
 | `componentName`   | `'MarkdownTag'` | Component the syntax compiles to.                            |
 | `stripFromTitles` | `true`          | `withMarkdownTags` only: remove tag syntax from page titles. |
 
-Style any color with one custom property: `.md-tag--green { --md-tag-color: #2e8555; }`.
+Style any color with one custom property: `.md-tag--green { --md-tag-color: #2e8555; }`. Text is white, except on yellow. Change it with `--md-tag-text`.
 
 [Source and full README on GitHub](https://github.com/binarynoir/vitepress-markdown-tags)
